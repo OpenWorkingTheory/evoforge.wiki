@@ -1,0 +1,18 @@
+# Lab Notes
+
+The `*_PLAN.md` files in the repository are lab notes: the design and the measurements behind a piece of work, with the status marked at the top. Finished ones are left as archives. This page is the index.
+
+| Plan | Status | What it was about |
+|---|---|---|
+| [TRANSFER_PLAN.md](https://github.com/PlussTestRob/evoforge/blob/main/TRANSFER_PLAN.md) | **Built, all seven stages** | Populations that move between environments: `--founders`, `evo evaluate`, `founders.jsonl`, the import guard, the transfer family and `transfer_matrix`. The five tutorials were run and written up. What remains open is replication across seeds, which is a loop over `--seed`, not a feature. See [[Moving Populations Between Environments]]. |
+| [FITNESS_PLAN.md](https://github.com/PlussTestRob/evoforge/blob/main/FITNESS_PLAN.md) | **Built, stages 1–6** | Elevation as part of the question: `net_gain`, `net_loss`, `climb`, `descent` with a hysteresis band, five `FitnessCfg` terms, `evo rescore` with its round-trip gate (worst drift 9.5e-7 on a 150-generation run). Stages 7–8 were deliberately skipped. `fall_distance` and `fall_penalty` were added afterwards when a 150-generation run confirmed that `descent_penalty` prices immobility as safest. |
+| [SENSOR_PLAN.md](https://github.com/PlussTestRob/evoforge/blob/main/SENSOR_PLAN.md) | **Built, stages 1–3** | The first exteroceptive sense: a lidar-like range sensor carried by a part. `TerrainModel::raycast` validated against 1200 marched rays, sensor genes and mounts, the `[sensor]` section, mutation operators, `sensing-climbers.toml`. One correction along the way: march resolution became a fixed 100 mm stride after a fixed step count stepped over the 152 mm terrace risers. Cost measured at 23% of throughput. Stage 5, beacons, is not built. |
+| [TERRAIN_PLAN_2.md](https://github.com/PlussTestRob/evoforge/blob/main/TERRAIN_PLAN_2.md) | **Historical record, built stages 1–6** | Successor to the first terrain plan. Shipped the split-impulse solver fix (positional correction becomes pseudo-velocity, never momentum; version 0.3.0, goldens re-baselined), perpendicular contact depth, the four fractal bands, spawn search over twelve placements, and the viewer's terrain mirror. Discrete obstacles were never built and are carried into the roadmap. |
+| [TERRAIN_PLAN.md](https://github.com/PlussTestRob/evoforge/blob/main/TERRAIN_PLAN.md) | **Historical record, built stages 1–4** | Built seeded fractal terrain, and the run found a pre-existing solver bug that invalidated the comparison: the fractal A/B scored higher than flat, and switching a champion's motors off left it travelling 97% as far. Kept for the reasoning and the measurements. |
+| [CURRICULUM_PLAN.md](https://github.com/PlussTestRob/evoforge/blob/main/CURRICULUM_PLAN.md) | **Proposed, not started** | A difficulty ramp: start a population on ground with the fractal field's character but no cliffs, and sharpen the cliffs in over a run, so a gait exists before falling off something becomes an available answer. Motivated by three of seven organisms recorded at generation 20 of a fractal run that move, descend, and stop. Also settles why the resume guard should not be given an escape hatch for a staged run. |
+
+## How a plan is written
+
+Status at the top, marked as built, historical or proposed. What already existed, what was built, what bites, and a stage table with a gate per stage. When a plan is finished it is left in place rather than rewritten, and its findings move to [[Results]], its procedures to [[Tutorials]], and its open items to the [[Roadmap]].
+
+When fixing a stale claim in any doc, edit it in place. Do not add a correction note beside the wrong text.
