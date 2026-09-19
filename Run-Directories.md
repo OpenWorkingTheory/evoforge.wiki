@@ -68,7 +68,7 @@ Checkpoints and replays are written to a temp file, fsynced, and renamed into pl
 
 `ARTIFACT_FORMAT` in `src/record.rs` is currently **10**; its doc comment carries the full version history. Reading a newer format than the binary knows is the only unconditional failure. Older artifacts load with fallback defaults for fields added since.
 
-Runs from 0.2.x (format below 10, or recorded before the 0.3.0 solver fix) will not re-simulate to their recorded fitness. `evo inspect` and `evo rescore` still work on them and their stored metrics are valid, but treat their fitness as an upper bound and do not resume them. See [CHANGELOG.md](https://github.com/PlussTestRob/evoforge/blob/main/CHANGELOG.md).
+Runs from 0.2.x (format below 10, or recorded before the 0.3.0 solver fix) will not re-simulate to their recorded fitness. `evo inspect` and `evo rescore` still work on them and their stored metrics are valid, but treat their fitness as an upper bound and do not resume them. See [CHANGELOG.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/CHANGELOG.md).
 
 ## Two ways to compare runs
 

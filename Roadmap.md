@@ -1,6 +1,6 @@
 # Roadmap
 
-A direction, not a schedule. Each phase names a seam that already exists in the code and says what has to change at it. The full text with the reasoning is [ROADMAP.md](https://github.com/PlussTestRob/evoforge/blob/main/ROADMAP.md).
+A direction, not a schedule. Each phase names a seam that already exists in the code and says what has to change at it. The full text with the reasoning is [ROADMAP.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/ROADMAP.md).
 
 ```text
 evolved locomotion  ->  richer evaluation  ->  varied environments and tasks

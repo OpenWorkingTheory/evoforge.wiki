@@ -52,12 +52,12 @@ Open work: beacons, discrete obstacles, tasks other than travelling, beacon and 
 
 This wiki is a guide. The repository's Markdown files remain the source of truth and are linked from every page:
 
-- [README.md](https://github.com/PlussTestRob/evoforge/blob/main/README.md) — front door
-- [CONFIG.md](https://github.com/PlussTestRob/evoforge/blob/main/CONFIG.md) — configuration in prose
-- [ARCHITECTURE.md](https://github.com/PlussTestRob/evoforge/blob/main/ARCHITECTURE.md) — design rationale
-- [RESULTS.md](https://github.com/PlussTestRob/evoforge/blob/main/RESULTS.md) — measured findings
-- [TUTORIALS.md](https://github.com/PlussTestRob/evoforge/blob/main/TUTORIALS.md) — guided experiments
-- [ROADMAP.md](https://github.com/PlussTestRob/evoforge/blob/main/ROADMAP.md) — phases and open questions
-- [CONTRIBUTING.md](https://github.com/PlussTestRob/evoforge/blob/main/CONTRIBUTING.md) and [CHANGELOG.md](https://github.com/PlussTestRob/evoforge/blob/main/CHANGELOG.md)
+- [README.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/README.md) — front door
+- [CONFIG.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/CONFIG.md) — configuration in prose
+- [ARCHITECTURE.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/ARCHITECTURE.md) — design rationale
+- [RESULTS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/RESULTS.md) — measured findings
+- [TUTORIALS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/TUTORIALS.md) — guided experiments
+- [ROADMAP.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/ROADMAP.md) — phases and open questions
+- [CONTRIBUTING.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/CONTRIBUTING.md) and [CHANGELOG.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/CHANGELOG.md)
 
-License: [MIT](https://github.com/PlussTestRob/evoforge/blob/main/LICENSE).
+License: [MIT](https://github.com/OpenWorkingTheory/evoforge/blob/main/LICENSE).

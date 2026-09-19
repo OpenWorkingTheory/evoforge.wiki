@@ -1,6 +1,6 @@
 # Contributing
 
-EvoForge is an open artificial-life laboratory. The best contributions are new experiments, new diagnostic probes, and findings from running longer or differently-seeded versions of existing experiments. The canonical text is [CONTRIBUTING.md](https://github.com/PlussTestRob/evoforge/blob/main/CONTRIBUTING.md).
+EvoForge is an open artificial-life laboratory. The best contributions are new experiments, new diagnostic probes, and findings from running longer or differently-seeded versions of existing experiments. The canonical text is [CONTRIBUTING.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/CONTRIBUTING.md).
 
 ## Building and testing
 

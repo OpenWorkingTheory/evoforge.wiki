@@ -1,6 +1,6 @@
 # Results
 
-Findings from actual runs. All figures come from the experiments and probes named; rerun them before trusting specific numbers. Everything here comes from one seed, `20260906`, unless stated. The full account with every table is [RESULTS.md](https://github.com/PlussTestRob/evoforge/blob/main/RESULTS.md).
+Findings from actual runs. All figures come from the experiments and probes named; rerun them before trusting specific numbers. Everything here comes from one seed, `20260906`, unless stated. The full account with every table is [RESULTS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/RESULTS.md).
 
 ## Unexpected behaviour is the point
 
