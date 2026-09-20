@@ -1,6 +1,6 @@
 # Results
 
-Findings from actual runs. All figures come from the experiments and probes named; rerun them before trusting specific numbers. Everything here comes from one seed, `20260906`, unless stated. The full account with every table is [RESULTS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/RESULTS.md).
+Findings from actual runs. All figures come from the experiments and probes named; rerun them before trusting specific numbers. Everything here comes from one seed, `20260906`, unless stated. The full account with every table is [RESULTS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/docs/RESULTS.md).
 
 ## Unexpected behaviour is the point
 
@@ -80,6 +80,22 @@ The golden tests cover sixty-four evaluations on flat ground and would not notic
 
 The general lesson: every recorded run is a fixture. `reproduce_probe` over the whole archive, 34 runs and 3,737 genomes, takes 79 seconds and splits cleanly on the version that recorded each run: every 0.3.0 run reproduces exactly, every earlier run differs downwards, which is the record of a bug that was fixed.
 
+## Replication on new seeds
+
+The three arms rerun at 300 generations on seed 20260919, plus flat on seed 20260920, with the landscape pinned so only founders and trials moved. Best / median at generation 299, reference seed in parentheses:
+
+| arm | best | median | mean parts |
+|---|---|---|---|
+| flat, 20260919 | 6.48 (12.75) | 1.95 (10.80) | 5.98 (4.12) |
+| flat, 20260920 | 9.83 | 5.87 | 3.94 |
+| rough, 20260919 | 10.40 (9.20) | 5.66 (7.35) | 5.97 (3.06) |
+| fractal, 20260919 | 4.09 (7.53) | 2.44 (3.53) | 7.02 (7.85) |
+
+- **The flat arm on seed 20260919 never learned to walk**: median travel 0.48 m, eight-part bodies, no sweep. Not a ceiling: the rough population of the same seed scores 9.0 on flat, and the reference flat population scores 9.3 under this seed's trials. A search failure from these founders. Three seeds on the same plane read 12.75, 9.83, 6.48.
+- **Rough beats flat** on seed 20260919, so "scores fall with difficulty" is not general. Fractal lowest and improving longest holds on both seeds.
+- **The fractal downhill bias inverted**: fitness correlates with elevation change at +0.82 here against −0.75 on the reference. That bias belonged to one lineage, not the ground.
+- **What held**: the corpse gate on every arm, fractal bodies larger than rough, the fractal population scoring better abroad than at home, the flat population keeping about a quarter of its score on fractal.
+
 ## Caveats
 
-One seed throughout. The run-to-run spread the union arm exposed is the scale of noise a single seed carries. Treat orderings as established, magnitudes as one sample, and replicate across seeds before calling anything a result.
+Everything in the sections above comes from seed 20260906. The replication shows magnitudes differing by a factor of two between seeds and one ordering inverting. Treat the corpse gate and the transfer shape as established, every number as one sample, and replicate across three seeds before calling anything a result.

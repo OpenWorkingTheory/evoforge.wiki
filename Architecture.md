@@ -1,6 +1,6 @@
 # Architecture
 
-Why the code is shaped the way it is, and where it is expected to change. The full rationale is [ARCHITECTURE.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/ARCHITECTURE.md).
+Why the code is shaped the way it is, and where it is expected to change. The full rationale is [ARCHITECTURE.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/docs/ARCHITECTURE.md).
 
 ## Three properties everything follows from
 

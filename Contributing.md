@@ -75,12 +75,12 @@ Each doc has one job. Put content in the right place rather than duplicating it.
 | File | Job |
 |---|---|
 | `README.md` | Front door only, about 250 lines. No config essays, results tables or lab notes. |
-| `CONFIG.md` | TOML guide in prose. |
-| `ARCHITECTURE.md` | Why the code is shaped this way, including replaceable seams. |
-| `RESULTS.md` | Measured findings. |
-| `ROADMAP.md` | Phases and open questions. |
+| `docs/CONFIG.md` | TOML guide in prose. |
+| `docs/ARCHITECTURE.md` | Why the code is shaped this way, including replaceable seams. |
+| `docs/RESULTS.md` | Measured findings. |
+| `docs/ROADMAP.md` | Phases and open questions. |
 | `CHANGELOG.md` | `ARTIFACT_FORMAT` bumps. Do not invent history. |
-| `TUTORIALS.md` | Guided experiments: exact commands, what to look at, what was observed. |
-| `*_PLAN.md` | Lab notes, status marked at top, historical ones left as archives. |
+| `docs/TUTORIALS.md` | Guided experiments: exact commands, what to look at, what was observed. |
+| `docs/plans/*_PLAN.md` | Lab notes, status marked at top; finished ones under `docs/plans/archive/`. |
 
 When fixing a stale claim, edit it in place. Do not add a correction note beside the wrong text. A source change touches at most one doc plus the changelog.

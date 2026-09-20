@@ -2,7 +2,7 @@
 
 Five experiments, run in order, each a few commands. Together they make one idea visible: **environment → selection pressure → differential fitness → inherited traits → adaptation**. Every figure was measured by running exactly these commands, and because EvoForge is deterministic, running them on your machine gives the same numbers bit for bit.
 
-This page is the outline. The full write-up with every table and the reasoning is [TUTORIALS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/TUTORIALS.md).
+This page is the outline. The full write-up with every table and the reasoning is [TUTORIALS.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/docs/TUTORIALS.md).
 
 ## Before you start
 

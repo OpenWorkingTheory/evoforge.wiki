@@ -67,4 +67,4 @@ Founding a run from two populations makes their union generation 0, and the firs
 
 ## Where to go next
 
-[[Tutorials]] walks through five experiments built on these commands with what was observed. [[Results]] summarises the measured findings. The design notes are in [TRANSFER_PLAN.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/TRANSFER_PLAN.md).
+[[Tutorials]] walks through five experiments built on these commands with what was observed. [[Results]] summarises the measured findings. The design notes are in [TRANSFER_PLAN.md](https://github.com/OpenWorkingTheory/evoforge/blob/main/docs/plans/archive/TRANSFER_PLAN.md).
